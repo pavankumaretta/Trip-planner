@@ -1,0 +1,17 @@
+# Environment
+.env
+**/.env
+
+# Node
+**/node_modules/
+**/dist/
+.expo/
+
+# Go
+backend/bin/
+backend/data/*.json
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/

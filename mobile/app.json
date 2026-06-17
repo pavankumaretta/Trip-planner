@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Trip Planner",
+    "slug": "trip-planner-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "tripplanner"
+  }
+}
